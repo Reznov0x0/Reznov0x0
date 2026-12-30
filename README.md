@@ -15,11 +15,7 @@
 ## Lambda
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Reznov0x0/lambda/main/logo_lambda.png" alt="Lambda" width="120">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Reznov0x0/lambda/main/assets/captura_1.png" alt="Lambda en tema oscuro" width="760">
+  <img src="https://raw.githubusercontent.com/Reznov0x0/Reznov0x0/main/logo_lambda.png" alt="Lambda" width="140">
 </p>
 
 **Lambda** es una app de mensajería privada: el servidor nunca ve el contenido de

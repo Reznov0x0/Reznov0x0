@@ -34,7 +34,7 @@ los mensajes, la base va cifrada con SQLCipher y todo el tráfico pasa por Tor.
 <p align="center">
   <a href="https://github.com/Reznov0x0/lambda"><img alt="Ver repositorio" src="https://img.shields.io/badge/Ver%20repositorio-101319.svg?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/Reznov0x0/lambda/releases"><img alt="Releases" src="https://img.shields.io/badge/Releases-v1.1.14-3d5bf0.svg?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/Reznov0x0/lambda/pkgs/container/lambda"><img alt="Container package" src="https://img.shields.io/badge/Packages-ghcr.io-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white"></a>
+  <a href="https://github.com/users/Reznov0x0/packages/container/lambda"><img alt="Container package" src="https://img.shields.io/badge/Packages-ghcr.io-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white"></a>
 </p>
 
 ---
@@ -43,5 +43,5 @@ los mensajes, la base va cifrada con SQLCipher y todo el tráfico pasa por Tor.
   <a href="https://x.com/ProjectLambda0x">X / Twitter</a> ·
   <a href="https://github.com/Reznov0x0/lambda">GitHub</a> ·
   <a href="https://github.com/Reznov0x0/lambda/releases">Releases</a> ·
-  <a href="https://github.com/Reznov0x0/lambda/pkgs/container/lambda">Packages</a>
+  <a href="https://github.com/users/Reznov0x0/packages/container/lambda">Packages</a>
 </p>
